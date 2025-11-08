@@ -1,0 +1,23 @@
+{
+  "name": "mc-agent",
+  "version": "1.0.0",
+  "main": "minecraft_bot.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "mineflayer": "^4.25.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "axios": "^1.13.1",
+    "minecraft-data": "^3.100.0",
+    "mineflayer-auto-eat": "^3.3.2",
+    "mineflayer-armor-manager": "^2.0.1",
+    "mineflayer-pvp": "^1.3.2",
+    "mineflayer-collectblock": "^1.4.1",
+    "mineflayer-tool": "^1.2.0"
+  }
+}
